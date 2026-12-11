@@ -1,0 +1,23 @@
+﻿CREATE TABLE [InvoiceSingerStream] (
+  [StreamID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [InvoiceID] LONG,
+  [InvoiceScreenNo] LONG CONSTRAINT [ReceiptScreenNo] UNIQUE,
+  [VatIssuer] VARCHAR (255),
+  [VatCustomer] VARCHAR (255),
+  [CardCustomer] VARCHAR (255),
+  [AADESlipID] VARCHAR (255),
+  [SlipSeries] VARCHAR (255),
+  [SlipNo] VARCHAR (255),
+  [NetAmountA] DOUBLE,
+  [NetAmountB] DOUBLE,
+  [NetAmountC] DOUBLE,
+  [NetAmountD] DOUBLE,
+  [NetAmountE] DOUBLE,
+  [VatAmountA] DOUBLE,
+  [VatAmountB] DOUBLE,
+  [VatAmountC] DOUBLE,
+  [VatAmountD] DOUBLE,
+  [VatAmountE] DOUBLE,
+  [SlipTotal] SINGLE,
+  [CurrencyTypeID] SHORT
+)

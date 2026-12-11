@@ -1,0 +1,4 @@
+﻿CREATE TABLE [ContactMethodsLookup] (
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [SymbolDescription] VARCHAR (40) CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL
+)

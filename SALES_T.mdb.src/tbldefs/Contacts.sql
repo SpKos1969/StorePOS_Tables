@@ -1,0 +1,22 @@
+﻿CREATE TABLE [Contacts] (
+  [Contact_ID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [Company_ID] LONG,
+  [ContactType] SHORT,
+  [Prefix] VARCHAR (5),
+  [FirstName] VARCHAR (20),
+  [LastName] VARCHAR (20),
+  [Suffix] VARCHAR (10),
+  [Title] VARCHAR (40),
+  [Address1] VARCHAR (35),
+  [Address2] VARCHAR (35),
+  [Address3] VARCHAR (35),
+  [City] VARCHAR (35),
+  [Region] VARCHAR (20),
+  [PostalCode] VARCHAR (20),
+  [CountryCode] LONG,
+  [Site] LONG,
+  [Department] LONG,
+  [Dear] VARCHAR (25),
+  [Source] VARCHAR (20)
+)

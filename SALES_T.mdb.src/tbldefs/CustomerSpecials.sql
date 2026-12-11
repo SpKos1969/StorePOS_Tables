@@ -1,0 +1,5 @@
+﻿CREATE TABLE [CustomerSpecials] (
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [CustomerSpecialID] AUTOINCREMENT CONSTRAINT [CustomerSpecialID] UNIQUE CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [CustomerSpecial] VARCHAR (50)
+)

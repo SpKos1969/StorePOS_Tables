@@ -1,0 +1,20 @@
+﻿CREATE TABLE [OpportunityStatusLookup] (
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [Status_ID] LONG CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [Status] VARCHAR (12),
+  [Description] VARCHAR (50),
+  [SaleWonMember] BIT,
+  [SaleLostMember] BIT,
+  [ValidationProcedure] VARCHAR (50),
+  [IncludeInOverviewReport] BIT,
+  [IncludeInHoldingPatternReport] BIT,
+  [LedgerEntryProcedure] VARCHAR (50),
+  [SecurityLevelRequired] SHORT,
+  [SalesMenuInclude] BIT,
+  [SupervisorMenuInclude] BIT,
+  [ManagerMenuInclude] BIT,
+  [SecretaryMenuInclude] BIT,
+  [AdminMenuInclude] BIT,
+  [AccountingMenuInclude] BIT,
+  [Shipping Menu Include] BIT
+)

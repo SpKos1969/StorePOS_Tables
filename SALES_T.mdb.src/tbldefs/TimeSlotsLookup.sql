@@ -1,0 +1,5 @@
+﻿CREATE TABLE [TimeSlotsLookup] (
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [TimeSlotType] SHORT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [TimeSlotDescription] VARCHAR (50)
+)

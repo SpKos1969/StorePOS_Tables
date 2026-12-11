@@ -1,0 +1,9 @@
+﻿CREATE TABLE [PosParams] (
+  [ID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [PosName] VARCHAR (255),
+  [Bank] VARCHAR (255),
+  [POSmethod] VARCHAR (255),
+  [POSnspProtocol] VARCHAR (255),
+  [POSapiKey] VARCHAR (255),
+  [POSauthCode] VARCHAR (255)
+)

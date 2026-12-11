@@ -1,0 +1,30 @@
+﻿{
+  "Info": {
+    "Class": "clsDbDocument",
+    "Description": "Database Documents Properties (DAO)"
+  },
+  "Items": {
+    "Databases": {
+      "SummaryInfo": {
+        "Author": {
+          "Type": 10,
+          "Value": "S. KOSTOPOULOS"
+        },
+        "Company": {
+          "Type": 10,
+          "Value": "KOSTOPOULOS BROS & CO L.T.D."
+        },
+        "Title": {
+          "Type": 10,
+          "Value": "SALES_T_2K"
+        }
+      },
+      "UserDefined": {
+        "ReplicateProject": {
+          "Type": 1,
+          "Value": true
+        }
+      }
+    }
+  }
+}

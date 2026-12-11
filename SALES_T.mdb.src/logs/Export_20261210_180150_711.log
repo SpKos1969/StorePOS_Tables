@@ -1,0 +1,234 @@
+﻿-------------------------------------
+Beginning Export of Source Files
+SALES_T.mdb
+VCS Version 5.1.0
+Export Format: 5.1.0
+Full Path: C:\RetailNow\PosData\SALES_T.mdb
+Export Folder: C:\RetailNow\PosData\SALES_T.mdb.src\
+10/12/2026 6:01:50 μμ
+Performing Full Export
+-------------------------------------
+Scanning source files...
+No db connections found in this database.
+No vbe forms found in this database.
+No proj properties found in this database.
+No saved specs found in this database.
+No modules found in this database.
+No commandbars found in this database.
+No shared images found in this database.
+No themes found in this database.
+No imex specs found in this database.
+No queries found in this database.
+No forms found in this database.
+No macros found in this database.
+No reports found in this database.
+No table data found in this database.
+No table data macros found in this database.
+No hidden attributes found in this database.
+-------------------------------------
+Exporting project...            SALES_T.mdb
+[1]
+-------------------------------------
+Exporting vb project...         SALES_T_2K
+[1]
+-------------------------------------
+Exporting vbe references...     stdole
+[2]
+-------------------------------------
+Exporting db properties...      Database Properties (DAO)
+[20]
+-------------------------------------
+Exporting tables...             Activities
+    Sanitized in 0,005 seconds.
+  Activities (SQL)
+  ActivityTypesLookup
+    Sanitized in 0,001 seconds.
+  ActivityTypesLookup (SQL)
+  AppConfigTable
+    Sanitized in 0,001 seconds.
+  AppConfigTable (SQL)
+  BillPayableTypes
+    Sanitized in 0,001 seconds.
+  BillPayableTypes (SQL)
+  Budget
+    Sanitized in 0,001 seconds.
+  Budget (SQL)
+  BudgetTimePeriods
+    Sanitized in 0,001 seconds.
+  BudgetTimePeriods (SQL)
+  ContactMethods
+    Sanitized in 0,001 seconds.
+  ContactMethods (SQL)
+  ContactMethodsLookup
+    Sanitized in 0,001 seconds.
+  ContactMethodsLookup (SQL)
+  ContactRelations
+    Sanitized in 0,001 seconds.
+  ContactRelations (SQL)
+  Contacts
+    Sanitized in 0,001 seconds.
+  Contacts (SQL)
+  ContactSource
+    Sanitized in 0,001 seconds.
+  ContactSource (SQL)
+  ContactTypesLookup
+    Sanitized in 0,001 seconds.
+  ContactTypesLookup (SQL)
+  Customers
+    Sanitized in 0,006 seconds.
+  Customers (SQL)
+  CustomerSpecials
+    Sanitized in 0,001 seconds.
+  CustomerSpecials (SQL)
+  CustomersSources
+    Sanitized in 0,002 seconds.
+  CustomersSources (SQL)
+  Departments
+    Sanitized in 0,001 seconds.
+  Departments (SQL)
+  DurationsLookup
+    Sanitized in 0,001 seconds.
+  DurationsLookup (SQL)
+  Notes
+    Sanitized in 0,001 seconds.
+  Notes (SQL)
+  OpportunitiesandTasks
+    Sanitized in 0,002 seconds.
+  OpportunitiesandTasks (SQL)
+  OpportunityCompetitors
+    Sanitized in 0,002 seconds.
+  OpportunityCompetitors (SQL)
+  OpportunityStatus
+    Sanitized in 0,002 seconds.
+  OpportunityStatus (SQL)
+  OpportunityStatusLookup
+    Sanitized in 0,004 seconds.
+  OpportunityStatusLookup (SQL)
+  PrioritiesLookup
+    Sanitized in 0,001 seconds.
+  PrioritiesLookup (SQL)
+  Reports
+    Sanitized in 0,002 seconds.
+  Reports (SQL)
+  ReportsParametric
+    Sanitized in 0,002 seconds.
+  ReportsParametric (SQL)
+  Sales
+    Sanitized in 0,002 seconds.
+  Sales (SQL)
+  Sites
+    Sanitized in 0,003 seconds.
+  Sites (SQL)
+  SlipsNumbers
+    Sanitized in 0,002 seconds.
+  SlipsNumbers (SQL)
+  TabelFormLookup
+    Sanitized in 0,002 seconds.
+  TabelFormLookup (SQL)
+  TelephoneDirectory
+    Sanitized in 0,006 seconds.
+  TelephoneDirectory (SQL)
+  TimeSlots
+    Sanitized in 0,001 seconds.
+  TimeSlots (SQL)
+  TimeSlotsLookup
+    Sanitized in 0,001 seconds.
+  TimeSlotsLookup (SQL)
+  TitlesLookup
+    Sanitized in 0,001 seconds.
+  TitlesLookup (SQL)
+  TransactionsLog
+    Sanitized in 0,007 seconds.
+  TransactionsLog (SQL)
+  TransactionsLogOffLine
+    Sanitized in 0,004 seconds.
+  TransactionsLogOffLine (SQL)
+  TransactionsTypes
+    Sanitized in 0,002 seconds.
+  TransactionsTypes (SQL)
+  Users
+    Sanitized in 0,004 seconds.
+  Users (SQL)
+[37]
+-------------------------------------
+Exporting relations...          {5C6F04DE-803E-406C-8966-CBCF7D4AC8CF}
+  {6896B652-3AA9-4A41-A7DF-CAD6AFE50A16}
+[2]
+-------------------------------------
+Exporting doc properties...     Database Documents
+[4]
+-------------------------------------
+Exporting nav pane groups...    Groups
+[1]
+-------------------------------------
+Done. (2,04 seconds)
+--------------------------------------------------
+                PERFORMANCE REPORTS
+--------------------------------------------------
+Category                      Count     Seconds
+--------------------------------------------------
+Tables                        37        1,64
+Relations                     2         0,05
+DB Properties                 20        0,05
+Doc Properties                4         0,04
+VB Project                    1         0,03
+Nav Pane Groups               1         0,03
+Project                       1         0,03
+VBE References                2         0,03
+Table Data Macros             0         0,02
+DB Connections                0         0,00
+Table Data                    0         0,00
+Proj Properties               0         0,00
+VBE Forms                     0         0,00
+Shared Images                 0         0,00
+IMEX Specs                    0         0,00
+Themes                        0         0,00
+Saved Specs                   0         0,00
+Reports                       0         0,00
+Queries                       0         0,00
+Hidden Attributes             0         0,00
+Forms                         0         0,00
+CommandBars                   0         0,00
+Modules                       0         0,00
+Macros                        0         0,00
+--------------------------------------------------
+TOTALS:                       68        1,93
+--------------------------------------------------
+
+--------------------------------------------------
+Operations                    Count     Seconds
+--------------------------------------------------
+Read File Bytes               119       1,02
+App.ExportXML()               37        0,15
+GUI Console Update            12        0,13
+Save Table SQL                37        0,07
+Convert to JSON               20        0,06
+Sanitize XML                  37        0,05
+Scan DB Objects               1         0,05
+Write File                    82        0,04
+Get File Property Hash        45        0,04
+Verify Path                   120       0,03
+Get File Content Hash         45        0,03
+Format XML                    37        0,03
+Get Modified Date             119       0,02
+Compare File                  82        0,02
+Increment Progress            2         0,01
+Delete File                   38        0,01
+Read File                     37        0,01
+Compute SHA256                266       0,01
+Cache Back-End Connections    1         0,01
+Meta: Read Description        37        0,00
+Meta: Hidden Attribute        37        0,00
+Quick Count Objects           1         0,00
+File Pattern Exists (API)     14        0,00
+Console Updates               12        0,00
+Build Table Type Cache        1         0,00
+Close Open Objects            1         0,00
+Clear Files by Ext            10        0,00
+modFileAccess.GetUncPath      1         0,00
+--------------------------------------------------
+Other Operations                        0,25
+TOTAL RUNTIME:                          2,04
+--------------------------------------------------
+
+

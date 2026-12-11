@@ -1,0 +1,21 @@
+﻿CREATE TABLE [InvoiceProviderArbitransInvoiceParams] (
+  [ID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [InvoiceScreenNo] LONG,
+  [provIssuerEmail] VARCHAR (255),
+  [provIssuerTel] VARCHAR (255),
+  [provIssuerScope] VARCHAR (255),
+  [provIssuerDOY] VARCHAR (255),
+  [provIssuerGEMI] VARCHAR (255),
+  [provCounterpartEmail] VARCHAR (255),
+  [provCounterpartTel] VARCHAR (255),
+  [provCounterpartCustID] VARCHAR (255),
+  [provCounterpartScope] VARCHAR (255),
+  [provCounterpartDOY] VARCHAR (255),
+  [provExtraFlag] BIT,
+  [provPartyName] VARCHAR (255),
+  [provPartyAddress] VARCHAR (255),
+  [provPartyTown] VARCHAR (255),
+  [provPartyPostCode] VARCHAR (255),
+  [provPartyCountryCode] VARCHAR (255),
+  [provInvoiceNotes] VARCHAR (255)
+)

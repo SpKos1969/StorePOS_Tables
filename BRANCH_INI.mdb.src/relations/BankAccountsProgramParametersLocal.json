@@ -1,0 +1,18 @@
+﻿{
+  "Info": {
+    "Class": "clsDbRelation",
+    "Description": "Database relationship"
+  },
+  "Items": {
+    "Name": "BankAccountsProgramParametersLocal",
+    "Attributes": 2,
+    "Table": "BankAccounts",
+    "ForeignTable": "ProgramParametersLocal",
+    "Fields": [
+      {
+        "Name": "ACC_ID",
+        "ForeignName": "issuer_iban"
+      }
+    ]
+  }
+}

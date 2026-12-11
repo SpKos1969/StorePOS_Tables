@@ -1,0 +1,5 @@
+﻿CREATE TABLE [ActivityTypesLookup] (
+  [ActivityType_ID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [ActivityTypeDescription] VARCHAR (20)
+)

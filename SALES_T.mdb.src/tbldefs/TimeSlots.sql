@@ -1,0 +1,7 @@
+﻿CREATE TABLE [TimeSlots] (
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [SlotNumber] LONG CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [Slot] DATETIME CONSTRAINT [Slot] UNIQUE,
+  [SlotType] SHORT,
+  [OldSlotType] SHORT
+)

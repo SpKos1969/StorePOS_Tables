@@ -1,0 +1,4 @@
+﻿CREATE TABLE [VatExceptionTypes] (
+  [ExceptionID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [ExceptionText] VARCHAR (255)
+)

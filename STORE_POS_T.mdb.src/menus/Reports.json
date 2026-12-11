@@ -1,0 +1,33 @@
+﻿{
+  "Info": {
+    "Class": "clsDbCommandBar",
+    "Description": "CommandBar"
+  },
+  "Items": {
+    "AdaptiveMenu": false,
+    "Context": "",
+    "Enabled": true,
+    "NameLocal": "Reports",
+    "Position": 1,
+    "Protection": 0,
+    "Type": 0,
+    "Controls": [
+      {
+        "ControlIdName": "Analyze with Microsoft Excel",
+        "BeginGroup": false,
+        "BuiltIn": true,
+        "Type": 1,
+        "Visible": true,
+        "Id": 566
+      },
+      {
+        "ControlIdName": "Close",
+        "BeginGroup": false,
+        "BuiltIn": true,
+        "Type": 1,
+        "Visible": true,
+        "Id": 106
+      }
+    ]
+  }
+}

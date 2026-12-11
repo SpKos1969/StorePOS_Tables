@@ -1,0 +1,7 @@
+﻿CREATE TABLE [Reports] (
+  [ReportID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [ReportTitle] VARCHAR (35),
+  [ReportDescription] VARCHAR (255),
+  [ReportName] VARCHAR (50)
+)

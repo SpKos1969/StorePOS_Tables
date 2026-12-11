@@ -1,0 +1,5 @@
+﻿CREATE TABLE [AppConfigTable] (
+  [s_GUID] GUID CONSTRAINT [s_GUID] UNIQUE,
+  [ConfigID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [StoreSubstractPassword] VARCHAR (20)
+)

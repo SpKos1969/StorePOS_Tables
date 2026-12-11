@@ -1,0 +1,4 @@
+﻿CREATE TABLE [SlipTransferCause] (
+  [CauseID] AUTOINCREMENT CONSTRAINT [PrimaryKey] PRIMARY KEY UNIQUE NOT NULL,
+  [Cause] VARCHAR (255)
+)
